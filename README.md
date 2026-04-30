@@ -1,4 +1,4 @@
-# CodeAlpha_Vehicle_Tracking
+# CodeAlpha_Object-Detection-and-Tracking
 
 This repository contains the source code for **Task 4: Object Detection and Tracking**, developed by S.Sai Krishna as part of the Artificial Intelligence Internship at CodeAlpha. 
 
